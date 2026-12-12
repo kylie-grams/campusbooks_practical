@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusBooks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>CampusBooks</h1>
+    <p>Second-hand textbooks from your Students' Union.</p>
+    <p id="authState" class="muted">Not logged in</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Listings</h2>
+      <button id="loadBtn">Refresh</button>
+      <div id="listStatus" class="status"></div>
+      <ul id="bookList"></ul>
+    </section>
+
+    <section>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input id="loginEmail" type="email" placeholder="Email" required>
+        <input id="loginPassword" type="password" placeholder="Password" required>
+        <button type="submit">Log in</button>
+      </form>
+      <div id="loginStatus" class="status"></div>
+    </section>
+
+    <section>
+      <h2>Add a book</h2>
+      <form id="bookForm">
+        <input id="bookTitle" placeholder="Title" required>
+        <input id="bookAuthor" placeholder="Author" required>
+        <input id="bookPrice" type="number" min="0" placeholder="Price" required>
+        <button type="submit">Add book</button>
+      </form>
+      <div id="bookStatus" class="status"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/script.js"></script>
+</body>
+</html>
